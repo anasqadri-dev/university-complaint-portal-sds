@@ -80,7 +80,7 @@ Instructor: Baber Sheikh
 
 ---
 
-## 👨Team Members
+## Team Members
 
 - Muhammad Anas Qadri
 - Shaheer Ahmed Siddiqui
